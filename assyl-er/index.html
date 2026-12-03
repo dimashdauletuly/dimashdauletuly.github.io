@@ -2,440 +2,184 @@
 <html lang="kk">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Асыл Ер — ұлттық киім, шапан | Астана</title>
-<meta property="og:title" content="Асыл Ер — ұлттық киім, шапан | Астана">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASSYL ER — ұлттық киім · Астана</title>
+<meta name="description" content="ASSYL ER — ұлттық шапандар, бомберлер, жилеттер, тақиялар. Астана. Қазақстан бойынша жеткізу.">
+<meta property="og:title" content="ASSYL ER — ұлттық киім · Астана">
 <meta property="og:image" content="https://dimashdauletuly.github.io/assyl-er/img/asyl_full.jpg">
-<meta name="description" content="Асыл Ер — жоғары сапалы ұлттық шапандар, бомберлер, жакеттер. Оптом ең тиімді баға. Қазақстан бойынша жеткізу. Астана.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Unbounded:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#14100c; --bg2:#1d1712; --card:#241c15; --line:#3a2e22;
-  --gold:#d4a94f; --gold2:#f1d48a; --cream:#f5ecdc; --muted:#b9a88f; --red:#b3261e;
-}
+:root{--navy:#13294b;--ink:#1b1b1b;--muted:#6b7280;--bg:#ffffff;--studio:#e9eaec;--line:#e5e7eb;--gold:#b8893a}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Montserrat,system-ui,sans-serif;background:var(--bg);color:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.5px;line-height:1.1}
-.orn{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23d4a94f' stroke-opacity='.09' stroke-width='1.4'%3E%3Cpath d='M30 6c6 8 6 14 0 18-6-4-6-10 0-18zM30 54c6-8 6-14 0-18-6 4-6 10 0 18zM6 30c8-6 14-6 18 0-4 6-10 6-18 0zM54 30c-8-6-14-6-18 0 4 6 10 6 18 0z'/%3E%3Ccircle cx='30' cy='30' r='3'/%3E%3C/g%3E%3C/svg%3E")}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .15s,box-shadow .15s;cursor:pointer;border:0}
-.btn:active{transform:scale(.97)}
-.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#2a1d0c;box-shadow:0 8px 24px -8px rgba(212,169,79,.6)}
-.btn-line{border:1.5px solid var(--gold);color:var(--gold2)}
-.wa-ico{width:20px;height:20px;flex:none}
+button{font:inherit;background:none;border:0;cursor:pointer;color:inherit}
 
 /* header */
-header{position:sticky;top:0;z-index:20;background:rgba(20,16,12,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:700;letter-spacing:3px;color:var(--gold2)}
-.logo small{display:block;font-family:Montserrat;font-size:9px;letter-spacing:5px;color:var(--muted);margin-top:-4px;text-align:center}
-.menu{display:flex;gap:26px;font-size:14px;color:var(--muted)}
-.menu a:hover{color:var(--gold2)}
-.nav .btn{padding:10px 18px;font-size:13px}
-@media(max-width:820px){.menu{display:none}}
+header{position:sticky;top:0;z-index:30;height:64px;display:grid;grid-template-columns:56px 1fr 56px;align-items:center;
+  background:rgba(255,255,255,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.burger{width:56px;height:64px;display:flex;align-items:center;justify-content:center}
+.burger span{display:block;width:24px;height:2px;background:var(--navy);box-shadow:0 7px 0 var(--navy),0 -7px 0 var(--navy)}
+.logo{justify-self:center;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:28px;letter-spacing:6px;color:var(--navy);line-height:1}
+.logo small{display:block;font-family:Manrope;font-size:8px;letter-spacing:5px;text-align:center;margin-top:3px;color:var(--gold)}
+.hdr-wa{width:56px;height:64px;display:flex;align-items:center;justify-content:center;color:var(--navy)}
+.hdr-wa svg{width:26px;height:26px}
+
+/* menu */
+.menu{position:fixed;inset:0;z-index:40;background:#fff;padding:90px 28px 40px;transform:translateX(-100%);transition:transform .35s ease;display:flex;flex-direction:column;gap:26px;overflow:auto}
+.menu.open{transform:none}
+.menu .x{position:absolute;top:14px;right:14px;width:44px;height:44px;font-size:30px;color:var(--navy);line-height:1}
+.menu a{font-family:Unbounded,sans-serif;font-weight:600;font-size:17px;letter-spacing:1.5px;text-transform:uppercase;color:var(--navy)}
+.menu .sep{height:24px}
+.menu a.small{font-size:12px}
 
 /* hero */
-.hero{position:relative;padding:72px 0 64px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-.tag{display:inline-block;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);padding:7px 14px;border-radius:999px;margin-bottom:22px}
-.hero h1{font-size:clamp(42px,7vw,74px);margin-bottom:18px}
-.hero h1 span{color:var(--gold2)}
-.hero p.lead{font-size:17px;color:var(--muted);max-width:520px;margin-bottom:30px}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
-.stats{display:flex;gap:30px;margin-top:38px;flex-wrap:wrap}
-.stats b{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;color:var(--gold2)}
-.stats span{font-size:13px;color:var(--muted)}
-.hero-art{position:relative;aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:radial-gradient(circle at 50% 30%,#3a2a18,#1a130d 70%);border:1px solid var(--line);display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
-.hero-art svg{width:82%;height:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
-.hero-art .seal{position:absolute;top:22px;right:22px;width:88px;height:88px;border-radius:50%;background:var(--red);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:26px;line-height:1;transform:rotate(-10deg);box-shadow:0 10px 30px -6px rgba(179,38,30,.7)}
-.hero-art .seal small{font-size:10px;font-weight:600;margin-top:4px;letter-spacing:1px}
-@media(max-width:820px){.hero{padding:40px 0 48px}.hero-grid{grid-template-columns:1fr;gap:36px}.hero-art{max-width:360px;margin:0 auto;width:100%}}
+.hero{position:relative;height:calc(100svh - 64px);min-height:520px;max-height:900px;overflow:hidden;background:var(--studio)}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.hero .cap{position:absolute;left:0;right:0;bottom:0;padding:120px 22px 34px;background:linear-gradient(transparent,rgba(0,0,0,.55));color:#fff}
+.hero h1{font-family:Unbounded,sans-serif;font-weight:600;font-size:clamp(22px,6vw,40px);letter-spacing:1px;text-transform:uppercase;line-height:1.15}
+.hero p{margin-top:10px;font-size:15px;opacity:.92;max-width:460px}
+.hero .go{display:inline-block;margin-top:18px;padding:13px 22px;border:1px solid #fff;font-family:Unbounded;font-size:12px;letter-spacing:2px;text-transform:uppercase}
 
-/* promo */
-.promo{background:linear-gradient(120deg,#5c120e,#8e1d16 55%,#5c120e);border-block:1px solid #a8372c}
-.promo .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding-block:34px}
-.promo img{width:150px;height:150px;border-radius:16px;object-fit:cover;border:2px solid rgba(255,255,255,.2)}
-.promo h2{font-size:clamp(30px,4.5vw,44px);color:#fff}
-.promo h2 b{color:var(--gold2)}
-.promo p{color:#f3d9d4;margin-top:6px}
-@media(max-width:820px){.promo .wrap{grid-template-columns:1fr;text-align:center;justify-items:center}}
+/* category */
+.cat{padding:28px 22px 22px;border-bottom:1px solid var(--line);background:#fafafa}
+.cat h2{font-family:Unbounded,sans-serif;font-weight:600;font-size:18px;letter-spacing:2px;text-transform:uppercase;color:var(--navy)}
+.cat p{margin-top:12px;font-size:15px;line-height:1.6;color:#333;max-width:560px}
 
-/* sections */
-section.block{padding:84px 0}
-.head{text-align:center;margin-bottom:46px}
-.head h2{font-size:clamp(34px,5vw,50px)}
-.head p{color:var(--muted);margin-top:10px}
-.divider{width:120px;height:14px;margin:14px auto 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14'%3E%3Cg fill='none' stroke='%23d4a94f' stroke-width='1.5'%3E%3Cpath d='M0 7h44M76 7h44'/%3E%3Cpath d='M60 1c5 3 5 9 0 12-5-3-5-9 0-12zM50 7c3-4 7-4 10 0-3 4-7 4-10 0zM70 7c-3-4-7-4-10 0 3 4 7 4 10 0z'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+/* product */
+.list{max-width:720px;margin:0 auto}
+.prod{border-bottom:1px solid var(--line)}
+.gal{position:relative;background:var(--studio)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;aspect-ratio:3/4;object-fit:cover;scroll-snap-align:center;display:block;background:var(--studio)}
+.bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(19,41,75,.12)}
+.bar i{display:block;height:100%;background:var(--navy);transition:transform .2s,width .2s;transform-origin:left}
+.count{position:absolute;top:12px;right:12px;background:rgba(255,255,255,.85);color:var(--navy);font-size:12px;font-weight:600;padding:4px 9px;border-radius:20px}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.8);color:var(--navy);font-size:20px;display:none}
+.arrow.l{left:10px}.arrow.r{right:10px}
+@media(hover:hover){.arrow{display:block}}
+.info{padding:16px 18px 22px}
+.row1{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.name{font-family:Unbounded,sans-serif;font-weight:600;font-size:15px;letter-spacing:1px;text-transform:uppercase;color:var(--navy)}
+.price{font-family:Unbounded,sans-serif;font-weight:600;font-size:14px;color:var(--navy);white-space:nowrap}
+.price.ask{font-family:Manrope;font-weight:600;font-size:12px;color:var(--muted);letter-spacing:.5px}
+.desc{margin-top:8px;font-size:14px;color:#555;line-height:1.55}
+.dots{display:flex;gap:8px;margin-top:12px}
+.dots b{width:18px;height:18px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #c8ccd2}
+.order{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:16px;width:100%;padding:14px;background:var(--navy);color:#fff;font-family:Unbounded;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
+.order svg{width:18px;height:18px}
 
-/* catalog */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-@media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.grid{grid-template-columns:1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
-.card:hover{transform:translateY(-4px);border-color:var(--gold)}
-.card .pic{aspect-ratio:4/5;overflow:hidden;display:flex;align-items:center;justify-content:center;position:relative}
-.card .pic svg{width:66%;height:auto}
-.card .pic img{width:100%;height:100%;object-fit:cover;object-position:center 25%;transition:transform .5s}
-.card:hover .pic img{transform:scale(1.04)}
-.hero-art img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
-.combo-img{width:100%;border-radius:16px;margin-bottom:18px;display:block}
-.price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:16px}
-.price s{color:var(--muted);font-size:18px}
-.price b{font-family:'Cormorant Garamond',serif;font-size:40px;color:var(--gold2)}
-.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.gal img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;border:1px solid var(--line)}
-@media(max-width:820px){.gal{grid-template-columns:repeat(2,1fr)}}
-.card .badge{position:absolute;top:14px;left:14px;background:var(--gold);color:#2a1d0c;font-size:11px;font-weight:700;padding:5px 10px;border-radius:999px;letter-spacing:.5px}
-.card .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card h3{font-size:28px;color:var(--gold2)}
-.card p{font-size:14px;color:var(--muted);flex:1}
-.card ul{list-style:none;font-size:13px;color:var(--cream);display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
-.card li{border:1px solid var(--line);padding:4px 10px;border-radius:999px}
-.card .btn{width:100%;padding:13px}
-
-/* wholesale */
-.opt{background:var(--bg2);border-block:1px solid var(--line)}
-.opt-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.opt h2{font-size:clamp(34px,5vw,48px);margin-bottom:14px}
-.opt h2 span{color:var(--gold2)}
-.combo{background:var(--card);border:1px solid var(--gold);border-radius:24px;padding:30px;position:relative}
-.combo .off{position:absolute;top:-18px;right:24px;background:var(--red);color:#fff;font-weight:700;padding:8px 16px;border-radius:999px;font-size:15px}
-.combo h3{font-size:30px;color:var(--gold2);margin-bottom:14px}
-.combo li{list-style:none;padding:12px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:10px}
-.combo li:last-of-type{border:0}
-.combo li b{color:var(--gold2);white-space:nowrap}
-.checks{list-style:none;display:grid;gap:12px;margin:22px 0 28px}
-.checks li{display:flex;gap:12px;align-items:flex-start;color:var(--muted)}
-.checks li:before{content:"✦";color:var(--gold)}
-@media(max-width:820px){.opt-grid{grid-template-columns:1fr}}
-
-/* features */
-.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-@media(max-width:900px){.feat{grid-template-columns:repeat(2,1fr)}}
-.feat div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 20px;text-align:center}
-.feat i{font-style:normal;font-size:34px;display:block;margin-bottom:12px}
-.feat h3{font-size:22px;color:var(--gold2);margin-bottom:6px}
-.feat p{font-size:13px;color:var(--muted)}
-
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
-@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
-.steps div{counter-increment:s;padding:24px;border-left:2px solid var(--gold);background:linear-gradient(90deg,rgba(212,169,79,.07),transparent)}
-.steps div:before{content:"0" counter(s);font-family:"Cormorant Garamond",serif;font-size:40px;color:var(--gold);display:block;line-height:1}
-.steps h3{font-size:22px;margin:8px 0 4px}
-.steps p{font-size:14px;color:var(--muted)}
-
-/* contact */
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-@media(max-width:820px){.contact{grid-template-columns:1fr}}
-.cbox{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}
-.cbox h3{font-size:28px;color:var(--gold2);margin-bottom:16px}
-.row{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
-.row:last-child{border:0}
-.row i{font-style:normal;font-size:22px;width:28px;text-align:center}
-.row small{display:block;color:var(--muted);font-size:12px}
-.row a{color:var(--cream);font-weight:600}
-.row a:hover{color:var(--gold2)}
-.cbox .btn{margin-top:18px;width:100%}
-
-footer{border-top:1px solid var(--line);padding:30px 0 100px;text-align:center;color:var(--muted);font-size:13px}
-footer .logo{font-size:22px;margin-bottom:8px}
-
-.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -6px rgba(37,211,102,.7);animation:pulse 2.4s infinite}
-.fab svg{width:32px;height:32px}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}50%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
-.reveal.on{opacity:1;transform:none}
+/* store */
+.store{padding:36px 22px 40px;background:#fafafa;border-top:1px solid var(--line)}
+.store h2{font-family:Unbounded;font-weight:600;font-size:18px;letter-spacing:2px;text-transform:uppercase;color:var(--navy);margin-bottom:18px}
+.srow{padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.srow small{display:block;color:var(--muted);font-size:12px;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px}
+.srow a{font-weight:600;color:var(--navy)}
+.real{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:22px}
+.real img{width:100%;aspect-ratio:3/4;object-fit:cover}
+footer{padding:26px 22px 90px;text-align:center;font-size:12px;color:var(--muted)}
+.fab{position:fixed;right:16px;bottom:16px;z-index:25;width:56px;height:56px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px -6px rgba(0,0,0,.35)}
+.fab svg{width:30px;height:30px;color:#fff}
 </style>
 </head>
 <body>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.1 16 5.1S27 9.9 27 15.8s-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.9 1.1 3.4.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></symbol>
-    <!-- шапан силуэті -->
-    <symbol id="chapan" viewBox="0 0 200 230">
-      <path fill="var(--c1)" d="M70 10 L100 30 L130 10 L172 26 Q186 32 190 48 L198 150 L174 156 L166 74 L162 222 Q100 230 38 222 L34 74 L26 156 L2 150 L10 48 Q14 32 28 26 Z"/>
-      <path fill="none" stroke="var(--c2)" stroke-width="7" d="M70 12 L100 32 L130 12 M100 32 L100 224"/>
-      <path fill="none" stroke="var(--c2)" stroke-width="5" stroke-dasharray="2 6" stroke-linecap="round" d="M88 40 L88 222 M112 40 L112 222"/>
-      <path fill="none" stroke="var(--c2)" stroke-width="6" d="M3 146 L27 152 M197 146 L173 152 M38 214 Q100 222 162 214"/>
-      <g fill="none" stroke="var(--c2)" stroke-width="2.5">
-        <path d="M60 120c8 10 8 18 0 24-8-6-8-14 0-24zM140 120c8 10 8 18 0 24-8-6-8-14 0-24z"/>
-        <path d="M48 132c8-6 16-6 24 0-8 6-16 6-24 0zM128 132c8-6 16-6 24 0-8 6-16 6-24 0z"/>
-      </g>
-    </symbol>
-    <!-- бомбер силуэті -->
-    <symbol id="bomber" viewBox="0 0 200 200">
-      <path fill="var(--c1)" d="M70 14 L100 24 L130 14 L172 30 Q186 36 190 52 L198 150 L174 154 L166 80 L164 172 L36 172 L34 80 L26 154 L2 150 L10 52 Q14 36 28 30 Z"/>
-      <rect x="34" y="166" width="132" height="18" rx="4" fill="var(--c2)"/>
-      <rect x="0" y="146" width="28" height="14" rx="3" fill="var(--c2)"/>
-      <rect x="172" y="146" width="28" height="14" rx="3" fill="var(--c2)"/>
-      <path fill="none" stroke="var(--c2)" stroke-width="6" d="M70 16 Q100 36 130 16"/>
-      <path stroke="var(--c2)" stroke-width="3" d="M100 30 L100 166"/>
-      <g fill="none" stroke="var(--c2)" stroke-width="3">
-        <path d="M100 60c14 14 14 28 0 38-14-10-14-24 0-38z" opacity=".0"/>
-        <path d="M60 96c9 11 9 20 0 27-9-7-9-16 0-27zM46 109c9-7 19-7 28 0-9 7-19 7-28 0z"/>
-        <path d="M140 96c9 11 9 20 0 27-9-7-9-16 0-27zM126 109c9-7 19-7 28 0-9 7-19 7-28 0z"/>
-      </g>
-    </symbol>
-    <!-- жакет / жилет -->
-    <symbol id="jacket" viewBox="0 0 200 210">
-      <path fill="var(--c1)" d="M66 10 L100 26 L134 10 L170 24 Q180 30 182 44 L186 196 Q100 206 14 196 L18 44 Q20 30 30 24 Z"/>
-      <path fill="none" stroke="var(--c2)" stroke-width="6" d="M66 12 L100 90 L134 12"/>
-      <path stroke="var(--c2)" stroke-width="3" d="M100 90 L100 200"/>
-      <g fill="var(--c2)"><circle cx="100" cy="112" r="5"/><circle cx="100" cy="140" r="5"/><circle cx="100" cy="168" r="5"/></g>
-      <g fill="none" stroke="var(--c2)" stroke-width="3">
-        <path d="M50 70c10 12 10 22 0 30-10-8-10-18 0-30zM36 85c10-8 20-8 28 0-8 8-18 8-28 0z"/>
-        <path d="M150 70c10 12 10 22 0 30-10-8-10-18 0-30zM136 85c10-8 20-8 28 0-8 8-18 8-28 0z"/>
-      </g>
-      <path fill="none" stroke="var(--c2)" stroke-width="4" d="M40 150 h34 M126 150 h34"/>
-    </symbol>
-  </defs>
-</svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.1 16 5.1S27 9.9 27 15.8s-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.9 1.1 3.4.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></symbol></svg>
 
 <header>
-  <div class="wrap nav">
-    <a href="#" class="logo">ASSYL ER<small>BRAND</small></a>
-    <nav class="menu">
-      <a href="#katalog">Каталог</a>
-      <a href="#optom">Оптом</a>
-      <a href="#artyqshylyq">Неге біз</a>
-      <a href="#bailanys">Байланыс</a>
-    </nav>
-    <a class="btn btn-gold js-wa" data-msg="Сәлеметсіз бе! Сайттан жазып отырмын." href="#"><svg class="wa-ico"><use href="#wa"/></svg>Жазу</a>
-  </div>
+  <button class="burger" aria-label="Мәзір" onclick="menu(true)"><span></span></button>
+  <a href="#" class="logo">ASSYL ER<small>BRAND</small></a>
+  <a class="hdr-wa js-wa" data-msg="Сәлеметсіз бе!" href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
 </header>
 
-<section class="hero orn">
-  <div class="wrap hero-grid">
-    <div class="reveal">
-      <span class="tag">Ұлттық киім · Астана</span>
-      <h1>Ұлттық киім — <span>ұлт бейнесі</span></h1>
-      <p class="lead">Жоғары сапалы ұлттық шапандар, бомберлер мен жакеттер. Қазақы нақыш пен заманауи стильдің үйлесімі — өзіңізге де, сыйлы қонағыңызға да лайықты таңдау.</p>
-      <div class="cta">
-        <a href="#katalog" class="btn btn-gold">Каталогты көру</a>
-        <a href="#" class="btn btn-line js-wa" data-msg="Сәлеметсіз бе! Оптом бағасын білгім келеді."><svg class="wa-ico"><use href="#wa"/></svg>Оптом бағасы</a>
-      </div>
-      <div class="stats">
-        <div><b>13K+</b><span>Instagram-дағы клиенттер</span></div>
-        <div><b>400+</b><span>үлгі мен жарияланым</span></div>
-        <div><b>🇰🇿</b><span>Бүкіл Қазақстанға жеткізу</span></div>
-      </div>
-    </div>
-    <div class="hero-art reveal">
-      <div class="seal">1+1<small>АКЦИЯ</small></div>
-      <img src="img/asyl_full.jpg" alt="Асыл шапаны">
-    </div>
+<nav class="menu" id="menu">
+  <button class="x" onclick="menu(false)" aria-label="Жабу">×</button>
+  <div id="menu-cats"></div>
+  <div class="sep"></div>
+  <a class="small" href="#dukan" onclick="menu(false)">Дүкен және байланыс</a>
+  <a class="small js-wa" data-msg="Сәлеметсіз бе! Оптом шарттарын білгім келеді." href="#">Оптом</a>
+</nav>
+
+<section class="hero">
+  <img src="img/hero.jpg" alt="ASSYL ER шапаны">
+  <div class="cap">
+    <h1>Ұлттық киім —<br>ұлт бейнесі</h1>
+    <p>Шапандар, бомберлер, жилеттер. Қазақстан бойынша жеткізу.</p>
+    <a class="go" href="#c0">Каталог</a>
   </div>
 </section>
 
-<section class="promo">
-  <div class="wrap">
-    <img src="img/akciya.jpg" alt="Асыл Ер 1+1 акциясы">
-    <div>
-      <h2>Барлық өнімге <b>1+1</b> акциясы!</h2>
-      <p>Бір шапан сатып алыңыз — екіншісі сізге СЫЙЛЫҚ 🎁 Бір шапанның бағасына екі шапан алу мүмкіндігін жіберіп алмаңыз.</p>
-    </div>
-    <a href="#" class="btn btn-gold js-wa" data-msg="Сәлеметсіз бе! 1+1 акциясы туралы білгім келеді."><svg class="wa-ico"><use href="#wa"/></svg>Акцияға жазылу</a>
+<main class="list" id="list"></main>
+
+<section class="store" id="dukan">
+  <h2>Дүкен</h2>
+  <div class="srow"><small>Мекенжай</small><a href="https://2gis.kz/astana/search/%D0%93%D0%B0%D0%B9%D0%B4%D0%B0%D1%80%20%D0%90%D0%BB%D0%B8%D0%B5%D0%B2%D0%B0%202" target="_blank" rel="noopener">Астана, Гайдар Әлиев к-сі, 2</a></div>
+  <div class="srow"><small>Телефон / WhatsApp</small><a href="tel:+77075061607">+7 707 506 16 07</a></div>
+  <div class="srow"><small>Instagram</small><a href="https://www.instagram.com/assyl_er_brand/" target="_blank" rel="noopener">@assyl_er_brand</a></div>
+  <div class="srow"><small>Жеткізу</small>Қазақстанның кез келген нүктесіне</div>
+  <div class="real">
+    <img src="img/dukan.jpg" alt="Дүкен іші" loading="lazy">
+    <img src="img/shapandar.jpg" alt="Шапандар сөресі" loading="lazy">
   </div>
 </section>
-
-<section class="block" id="katalog">
-  <div class="wrap">
-    <div class="head reveal"><h2>Біздің коллекция</h2><div class="divider"></div><p>Әр өлшем бар · Ер азаматтарға және жұбайларға</p></div>
-    <div class="grid">
-
-      <article class="card reveal">
-        <div class="pic"><span class="badge" style="z-index:1">ХИТ</span>
-          <img src="img/myrza_full.jpg" alt="Мырза шапаны"></div>
-        <div class="body">
-          <h3>Мырза шапаны</h3>
-          <p>Ер азаматтың айбыны. Ұлттық нақыш пен заманауи стильді үйлестірген ерекше туынды — келбетке сән, болмысқа салмақ.</p>
-          <ul><li>Ерекше дизайн</li><li>Барлық өлшем</li></ul>
-          <a href="#" class="btn btn-gold js-wa" data-msg="Сәлеметсіз бе! «Мырза шапаны» туралы білгім келеді: бағасы мен өлшемдері."><svg class="wa-ico"><use href="#wa"/></svg>Тапсырыс беру</a>
-        </div>
-      </article>
-
-      <article class="card reveal">
-        <div class="pic">
-          <img src="img/asyl_front.jpg" alt="Асыл шапаны"></div>
-        <div class="body">
-          <h3>Асыл шапаны</h3>
-          <p>Сапалы мата, ерекше ою, жарасымды үлгі. Тойға, мерекеге және сыйлыққа керемет таңдау.</p>
-          <ul><li>Сапалы мата</li><li>Сыйлыққа</li></ul>
-          <a href="#" class="btn btn-gold js-wa" data-msg="Сәлеметсіз бе! «Асыл шапаны» туралы білгім келеді: бағасы мен өлшемдері."><svg class="wa-ico"><use href="#wa"/></svg>Тапсырыс беру</a>
-        </div>
-      </article>
-
-      <article class="card reveal">
-        <div class="pic"><span class="badge" style="z-index:1">ЖАҢА</span>
-          <img src="img/alash_full.jpg" alt="Алаш бомбері"></div>
-        <div class="body">
-          <h3>Алаш бомбері</h3>
-          <p>Ұлттық рух пен заманауи стиль. Қазақы ою, айбынды дизайн, күнделікті киюге ыңғайлы.</p>
-          <ul><li>Күнделікті</li><li>Ұлттық ою</li></ul>
-          <a href="#" class="btn btn-gold js-wa" data-msg="Сәлеметсіз бе! «Алаш бомбері» туралы білгім келеді: бағасы мен өлшемдері."><svg class="wa-ico"><use href="#wa"/></svg>Тапсырыс беру</a>
-        </div>
-      </article>
-
-      <article class="card reveal">
-        <div class="pic">
-          <img src="img/zhilet.jpg" alt="Ұлттық жилет"></div>
-        <div class="body">
-          <h3>Ұлттық жилет</h3>
-          <p>Оюлы матадан тігілген, ішкі астары жібектей жилет. Ақ көйлекпен де, шапанмен де жарасады — тойға, мерекеге таптырмас.</p>
-          <ul><li>Оюлы мата</li><li>Комбоға кіреді</li></ul>
-          <a href="#" class="btn btn-gold js-wa" data-msg="Сәлеметсіз бе! Ұлттық жилет туралы білгім келеді: бағасы мен өлшемдері."><svg class="wa-ico"><use href="#wa"/></svg>Тапсырыс беру</a>
-        </div>
-      </article>
-
-      <article class="card reveal">
-        <div class="pic">
-          <img src="img/ak_shapan.jpg" alt="Ақ шапан"></div>
-        <div class="body">
-          <h3>Ақ шапан</h3>
-          <p>Қара оюмен көмкерілген ақ және сүт түсті шапандар. Құдалыққа, үйлену тойына, сыйлы қонаққа жабуға — жұп етіп те алуға болады.</p>
-          <ul><li>Той / құдалық</li><li>Жұп шапан</li></ul>
-          <a href="#" class="btn btn-gold js-wa" data-msg="Сәлеметсіз бе! Ақ шапан / жұп шапандар туралы білгім келеді."><svg class="wa-ico"><use href="#wa"/></svg>Тапсырыс беру</a>
-        </div>
-      </article>
-
-      <article class="card reveal">
-        <div class="pic">
-          <img src="img/takiya.jpg" alt="Ұлттық тақиялар"></div>
-        <div class="body">
-          <h3>Тақия</h3>
-          <p>Оюлы жиекті ұлттық тақиялар — ақ, көк, жасыл, қара түстер. Шапанмен бірге толық образ.</p>
-          <ul><li>Түрлі түс</li><li>Сыйлыққа</li></ul>
-          <a href="#" class="btn btn-gold js-wa" data-msg="Сәлеметсіз бе! Тақия туралы білгім келеді: бағасы мен түстері."><svg class="wa-ico"><use href="#wa"/></svg>Тапсырыс беру</a>
-        </div>
-      </article>
-
-      <article class="card reveal">
-        <div class="pic"><span class="badge" style="z-index:1;background:var(--red);color:#fff">−50%</span>
-          <img src="img/kombo_poster.jpg" style="object-position:center top" alt="Асыл Ер комбосы"></div>
-        <div class="body">
-          <h3>Асыл Ер комбосы</h3>
-          <p>Ұлттық киімді ұлықтайтын жандарға теңдессіз ұсыныс: 8 бұйым бір жинақта. 345 000 ₸ орнына — <b style="color:var(--gold2)">172 500 ₸</b>.</p>
-          <ul><li>8 бұйым</li><li>50% жеңілдік</li></ul>
-          <a href="#optom" class="btn btn-gold">Толығырақ</a>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<section class="block opt orn" id="optom">
-  <div class="wrap opt-grid">
-    <div class="reveal">
-      <span class="tag">Оптом</span>
-      <h2>Қазақстан бойынша оптом — <span>ең тиімді баға</span></h2>
-      <p style="color:var(--muted)">Дүкен иелеріне, той жасаушыларға, ұжымдарға және сыйлық іздегендерге арнайы шарттар.</p>
-      <ul class="checks">
-        <li>Көтерме бағасы — бөлшек саудадан әлдеқайда төмен</li>
-        <li>Барлық өлшем мен түс қоймада</li>
-        <li>Елдің кез келген нүктесіне жеткізу</li>
-        <li>Жеке кеңес — WhatsApp арқылы</li>
-      </ul>
-      <a href="#" class="btn btn-gold js-wa" data-msg="Сәлеметсіз бе! Оптом шарттары мен прайсты жібересіз бе?"><svg class="wa-ico"><use href="#wa"/></svg>Прайс сұрау</a>
-    </div>
-    <div class="combo reveal">
-      <span class="off">−50%</span>
-      <img class="combo-img" src="img/kombo_poster.jpg" alt="Асыл Ер комбосы — 8 ұлттық киім">
-      <h3>🔥 Асыл Ер комбосы</h3>
-      <ul>
-        <li><span>3 түрлі жұп шапан</span><b>6 дана</b></li>
-        <li><span>Асыл Ер шапаны</span><b>1 дана</b></li>
-        <li><span>Асыл Ер жакеті</span><b>1 дана</b></li>
-      </ul>
-      <div class="price"><s>345 000 ₸</s><b>172 500 ₸</b><span style="color:var(--muted);font-size:13px">8 ұлттық киім · 172 500 ₸ үнемдейсіз</span></div>
-      <a href="#" class="btn btn-gold js-wa" style="width:100%;margin-top:18px" data-msg="Сәлеметсіз бе! «Асыл Ер комбосы» (50% жеңілдік) туралы білгім келеді."><svg class="wa-ico"><use href="#wa"/></svg>Комбоға тапсырыс</a>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="artyqshylyq">
-  <div class="wrap">
-    <div class="head reveal"><h2>Неге «Асыл Ер»?</h2><div class="divider"></div></div>
-    <div class="feat">
-      <div class="reveal"><i>✨</i><h3>Жоғары сапа</h3><p>Сапалы мата, мұқият тігіс, ұзақ уақыт сақталатын түр.</p></div>
-      <div class="reveal"><i>🇰🇿</i><h3>Ұлттық нақыш</h3><p>Қазақы ою-өрнек пен заманауи үлгінің үйлесімі.</p></div>
-      <div class="reveal"><i>💰</i><h3>Тиімді баға</h3><p>Оптом және бөлшек — Қазақстандағы ең тиімді баға.</p></div>
-      <div class="reveal"><i>🚚</i><h3>Жеткізу</h3><p>Елдің кез келген қаласы мен ауылына жеткіземіз.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="block" style="padding-top:0">
-  <div class="wrap">
-    <div class="head reveal"><h2>Қалай тапсырыс беремін?</h2><div class="divider"></div></div>
-    <div class="steps">
-      <div class="reveal"><h3>Таңдаңыз</h3><p>Каталогтан ұнаған үлгіні таңдаңыз.</p></div>
-      <div class="reveal"><h3>Жазыңыз</h3><p>WhatsApp-қа жазыңыз — өлшем мен түсті нақтылаймыз.</p></div>
-      <div class="reveal"><h3>Төлеңіз</h3><p>Ыңғайлы тәсілмен төлем жасайсыз.</p></div>
-      <div class="reveal"><h3>Алыңыз</h3><p>Дүкеннен алып кетесіз немесе жеткізіп береміз.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="block" style="padding-top:0">
-  <div class="wrap">
-    <div class="head reveal"><h2>Біздің дүкен</h2><div class="divider"></div><p>Келіңіздер, сіздерді күтеміз!</p></div>
-    <div class="gal">
-      <img class="reveal" src="img/dukan.jpg" alt="Асыл Ер дүкені">
-      <img class="reveal" src="img/shapandar.jpg" alt="Шапандар коллекциясы">
-      <img class="reveal" src="img/asyl_detail.jpg" alt="Асыл шапанының оюы">
-      <img class="reveal" src="img/alash_back.jpg" alt="Алаш бомбері">
-      <img class="reveal" src="img/myrza_close.jpg" alt="Мырза шапаны">
-      <img class="reveal" src="img/at.jpg" alt="Ұлттық стиль">
-      <img class="reveal" src="img/paket.jpg" alt="Фирмалық қаптама">
-      <img class="reveal" src="img/akciya2.jpg" alt="1+1 акция">
-    </div>
-    <p style="text-align:center;margin-top:24px"><a class="btn btn-line" href="https://www.instagram.com/assyl_er_brand/" target="_blank" rel="noopener">📸 Instagram-да көбірек үлгі</a></p>
-  </div>
-</section>
-
-<section class="block orn" id="bailanys" style="background-color:var(--bg2);border-top:1px solid var(--line)">
-  <div class="wrap">
-    <div class="head reveal"><h2>Дүкенге келіңіз</h2><div class="divider"></div><p>Киіп көріп, өз көзіңізбен таңдаңыз</p></div>
-    <div class="contact">
-      <div class="cbox reveal">
-        <h3>Байланыс</h3>
-        <div class="row"><i>📍</i><div><small>Мекенжай</small><a href="https://2gis.kz/astana/search/%D0%93%D0%B0%D0%B9%D0%B4%D0%B0%D1%80%20%D0%90%D0%BB%D0%B8%D0%B5%D0%B2%D0%B0%202" target="_blank" rel="noopener">Астана, Гайдар Әлиев к-сі, 2</a></div></div>
-        <div class="row"><i>📞</i><div><small>Телефон</small><a href="tel:+77075061607">+7 707 506 16 07</a></div></div>
-        <div class="row"><i>💬</i><div><small>WhatsApp</small><a href="#" class="js-wa" data-msg="Сәлеметсіз бе!">+7 707 506 16 07</a></div></div>
-        <div class="row"><i>📸</i><div><small>Instagram</small><a href="https://www.instagram.com/assyl_er_brand/" target="_blank" rel="noopener">@assyl_er_brand</a></div></div>
-      </div>
-      <div class="cbox reveal" style="display:flex;flex-direction:column;justify-content:center;text-align:center">
-        <h3>Сұрағыңыз бар ма?</h3>
-        <p style="color:var(--muted)">Бағасын, өлшемін, түсін және жеткізу мерзімін WhatsApp арқылы бірден айтамыз.</p>
-        <a href="#" class="btn btn-gold js-wa" data-msg="Сәлеметсіз бе! Сұрағым бар еді."><svg class="wa-ico"><use href="#wa"/></svg>WhatsApp-қа жазу</a>
-        <a href="tel:+77075061607" class="btn btn-line" style="margin-top:12px;width:100%">📞 Қоңырау шалу</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="logo">ASSYL ER</div>
-  © <span id="y"></span> «Асыл Ер» — ұлттық киім дүкені · Астана
-</footer>
-
-<a href="#" class="fab js-wa" data-msg="Сәлеметсіз бе! Сайттан жазып отырмын." aria-label="WhatsApp"><svg style="color:#fff"><use href="#wa"/></svg></a>
+<footer>© <span id="y"></span> ASSYL ER · Астана</footer>
+<a class="fab js-wa" data-msg="Сәлеметсіз бе!" href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
 
 <script>
 const PHONE='77075061607';
-document.querySelectorAll('.js-wa').forEach(a=>{
-  a.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(a.dataset.msg||'Сәлеметсіз бе!');
-  a.target='_blank';a.rel='noopener';
+/* Каталог деректері: суреттер — img/.jpg<атауы> */
+const CATS=[
+ {id:'shapan',title:'Шапандар',text:'Ұлттық нақыш пен заманауи силуэттің үйлесімі. Сапалы мата, қолмен таңдалған ою — тойға да, күнделікті киюге де.',items:[
+   {name:'Асыл шапаны',desc:'Графит түсті жүн шапан, мыс-қызғылт оюмен көмкерілген.',imgs:['asyl_1','asyl_2','asyl_3'],dots:['#3a3d42']},
+   {name:'Мырза шапаны',desc:'Көк негіздегі қоңыр ірі ою — ер азаматтың айбыны.',imgs:['myrza_1'],dots:['#1f3a5f']},
+   {name:'Ақ шапан',desc:'Сүт түсті шапан, қара оюмен. Құдалыққа, тойға, сыйға.',imgs:['ak_1'],dots:['#efe6d6']},
+ ]},
+ {id:'bomber',title:'Бомберлер',text:'Күнделікті стильдегі ұлттық рух: түркі оюлы бомберлер.',items:[
+   {name:'Алаш бомбері',desc:'Жасыл-алтын түркі оюлы бомбер, ішкі астары жібектей.',imgs:['alash_1','alash_2'],dots:['#2f5d5a']},
+ ]},
+ {id:'zhilet',title:'Жилеттер',text:'Ақ көйлекпен де, шапанмен де жарасатын оюлы жилеттер.',items:[
+   {name:'Ұлттық жилет',desc:'Оюлы матадан тігілген, ішкі астары көк жібек.',imgs:['zhilet_1'],dots:['#8c7a55']},
+ ]},
+ {id:'takiya',title:'Тақиялар',text:'Оюлы жиекті тақиялар — шапанға толық образ.',items:[
+   {name:'Тақия',desc:'Ақ, көк, жасыл, қара түстер.',imgs:['takiya_1'],dots:['#f2f2f2','#1d3f57','#2f6b5a','#222']},
+ ]},
+ {id:'kombo',title:'Комбо −50%',text:'Ұлттық киімді ұлықтайтындарға арнайы ұсыныс: 8 ұлттық киім бір жинақта.',items:[
+   {name:'Асыл Ер комбосы',desc:'3 түрлі жұп шапан (6 дана) + Асыл Ер шапаны + Асыл Ер жакеті. Негізгі бағасы 345 000 ₸.',imgs:['kombo_1'],price:'172 500 ₸',dots:[]},
+ ]},
+];
+const IMG=window.IMG||{};
+const src=k=>IMG[k]||('img/'+k+'.jpg');
+const wa=m=>'https://wa.me/'+PHONE+'?text='+encodeURIComponent(m);
+let h='';
+CATS.forEach((c,ci)=>{
+  h+=`<div class="cat" id="c${ci}"><h2>${c.title}</h2><p>${c.text}</p></div>`;
+  c.items.forEach(p=>{
+    h+=`<article class="prod"><div class="gal"><div class="track">`+p.imgs.map((k,i)=>`<img src="${src(k)}" alt="${p.name} — ${i+1}" ${i?'loading="lazy"':''}>`).join('')+`</div>`
+      +(p.imgs.length>1?`<span class="count">1 / ${p.imgs.length}</span><button class="arrow l" aria-label="Алдыңғы">‹</button><button class="arrow r" aria-label="Келесі">›</button>`:'')
+      +`<div class="bar"><i style="width:${100/p.imgs.length}%"></i></div></div>`
+      +`<div class="info"><div class="row1"><span class="name">${p.name}</span>`
+      +(p.price?`<span class="price">${p.price}</span>`:`<span class="price ask">Бағасын сұраңыз</span>`)+`</div>`
+      +`<p class="desc">${p.desc}</p>`
+      +(p.dots.length?`<div class="dots">${p.dots.map(d=>`<b style="background:${d}"></b>`).join('')}</div>`:'')
+      +`<a class="order" target="_blank" rel="noopener" href="${wa('Сәлеметсіз бе! «'+p.name+'» туралы білгім келеді: бағасы мен өлшемдері.')}"><svg><use href="#wa"/></svg>Тапсырыс беру</a></div></article>`;
+  });
 });
+document.getElementById('list').innerHTML=h;
+document.getElementById('menu-cats').innerHTML=CATS.map((c,i)=>`<a href="#c${i}" onclick="menu(false)">${c.title}</a>`).join('');
+document.querySelectorAll('#menu-cats a').forEach(a=>a.style.display='block');
+document.getElementById('menu-cats').style.cssText='display:flex;flex-direction:column;gap:26px';
+document.querySelectorAll('.gal').forEach(g=>{
+  const t=g.querySelector('.track'),bar=g.querySelector('.bar i'),cnt=g.querySelector('.count'),n=t.children.length;
+  const upd=()=>{const i=Math.round(t.scrollLeft/t.clientWidth);bar.style.transform=`translateX(${i*100}%)`;if(cnt)cnt.textContent=`${i+1} / ${n}`};
+  t.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});
+  g.querySelector('.arrow.l')?.addEventListener('click',()=>t.scrollBy({left:-t.clientWidth,behavior:'smooth'}));
+  g.querySelector('.arrow.r')?.addEventListener('click',()=>t.scrollBy({left:t.clientWidth,behavior:'smooth'}));
+});
+document.querySelectorAll('.js-wa').forEach(a=>{a.href=wa(a.dataset.msg||'Сәлеметсіз бе!');a.target='_blank';a.rel='noopener'});
+function menu(o){document.getElementById('menu').classList.toggle('open',o)}
 document.getElementById('y').textContent=new Date().getFullYear();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 </body>
 </html>
