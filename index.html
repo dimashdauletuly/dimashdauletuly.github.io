@@ -262,7 +262,7 @@ footer{padding:28px 0 20px;color:var(--dim);font-size:12.5px;text-align:center;b
     </div>
     <div class="timer"><span>⏳ Жеңілдік бітуіне:</span><span class="cd">05:00</span></div>
     <a class="btn" href="#price">Курсты алу · 4 990 ₸-ден →</a>
-    <p class="note" id="heroNote">Бастапқы баға — <s>14 990 ₸</s> · <b style="color:var(--accent2)">жеңілдік 5 минутқа</b> · Kaspi арқылы</p>
+    <p class="note" id="heroNote">Бастапқы баға <s>14 990 ₸</s> · <b style="color:var(--accent2)">қазір −67%</b> · Kaspi арқылы</p>
     <a class="meta-site" href="#site"><b>👀</b><span>Осы сайтты да <em>ЖИ жасады</em> — курста қалай жасалатынын көрсетемін</span><i>→</i></a>
   </div>
 </header>
@@ -271,7 +271,7 @@ footer{padding:28px 0 20px;color:var(--dim);font-size:12.5px;text-align:center;b
 <section style="padding-top:44px">
   <div class="wrap">
     <div class="reels-head rv">
-      <div><div class="label mono">01 · Өз видеоңыз</div><h2>Мені <span class="acc">Claude монтаждады</span></h2></div>
+      <div><div class="label mono">01 · Монтаж</div><h2>Мені <span class="acc">Claude монтаждады</span></h2></div>
       <small>сырғытыңыз →</small>
     </div>
     <p class="reels-sub rv">Түсіремін → ЖИ-ге жіберемін → дайын рилс. CapCut-сыз.</p>
@@ -283,7 +283,7 @@ footer{padding:28px 0 20px;color:var(--dim);font-size:12.5px;text-align:center;b
     </div>
 
     <div class="reels-head rv" style="margin-top:40px">
-      <div><div class="label mono">02 · Түсірмей-ақ</div><h2>2D / 3D <span class="acc">мультфильмдер</span></h2></div>
+      <div><div class="label mono">02 · Мультфильм</div><h2>2D / 3D <span class="acc">мультфильмдер</span></h2></div>
       <small>сырғытыңыз →</small>
     </div>
     <p class="reels-sub rv">Камера да, актер де жоқ — кейіпкер, дауыс, субтитр бәрі ЖИ.</p>
@@ -412,7 +412,7 @@ footer{padding:28px 0 20px;color:var(--dim);font-size:12.5px;text-align:center;b
         <div class="ribbon">🔥 Жеңілдікпен</div>
         <div class="pname mono">ЖИ-монтаж курсы</div>
         <div class="pp" id="basicPrice"><b>4 990 ₸</b><s>14 990 ₸</s><span class="badge">−67%</span></div>
-        <p class="pnote" id="basicNote">Жеңілдік бағасы сізге 5 минутқа сақталады</p>
+        <p class="pnote" id="basicNote">Таймер біткенше жазсаңыз — баға 4 990 ₸</p>
         <ul>
           <li>Телефонмен ЖИ монтаж</li>
           <li>Түсірмей-ақ видео: дауыс, анимация, мульт</li>
@@ -471,7 +471,13 @@ footer{padding:28px 0 20px;color:var(--dim);font-size:12.5px;text-align:center;b
 
   // Кері санақ: 5 минут, біткен соң қайтадан 5 минуттан басталады (шексіз цикл).
   var MIN = 5, KEY = "promo_start", start = Date.now(), iv, P = MIN * 60 * 1000;
-  try { var st = parseInt(localStorage.getItem(KEY), 10); if (st && st <= Date.now()) start = st; else localStorage.setItem(KEY, String(start)); } catch (e) {}
+  // Басталған уақыт сақталады (localStorage + cookie) — шығып қайта кірсе де таймер жалғасады.
+  var st = NaN;
+  try { st = parseInt(localStorage.getItem(KEY), 10); } catch (e) {}
+  if (!(st > 0)) { var m = document.cookie.match(/(?:^|; )promo_start=(\d+)/); if (m) st = parseInt(m[1], 10); }
+  if (st > 0 && st <= Date.now()) start = st;
+  try { localStorage.setItem(KEY, String(start)); } catch (e) {}
+  try { document.cookie = KEY + "=" + start + "; max-age=31536000; path=/; SameSite=Lax"; } catch (e) {}
   var cds = document.querySelectorAll(".cd, .cd-bar");
   function tick(){
     var left = P - ((Date.now() - start) % P);
