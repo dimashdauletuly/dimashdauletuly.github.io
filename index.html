@@ -104,7 +104,7 @@ section{padding:64px 0;overflow-x:clip}
 .learn .card{display:flex;gap:16px;align-items:flex-start;padding:22px}
 .learn .ic{flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;background:var(--card2);border:1px solid var(--line2)}
 .learn p{color:var(--muted);font-size:15px;margin-top:6px}
-.learn .hot{background:linear-gradient(160deg,#8a5129,#6b3d1f 55%,#4a2914);border-color:rgba(255,220,180,.18)}
+.learn .hot,.prog .hot{background:linear-gradient(160deg,#8a5129,#6b3d1f 55%,#4a2914);border-color:rgba(255,220,180,.18)}
 .learn .hot p{color:#f3d6b8}
 .learn .hot .ic{background:rgba(18,10,5,.35);border-color:rgba(255,220,180,.2)}
 .tagnew{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:.06em;color:#5a3015;background:#fff1df;border-radius:999px;padding:3px 8px;margin-left:6px;vertical-align:middle}
@@ -144,6 +144,17 @@ section{padding:64px 0;overflow-x:clip}
 .bchat div{max-width:84%;padding:10px 14px;border-radius:16px;line-height:1.35}
 .bchat .me{align-self:flex-end;background:#c98b52;color:#1b0f07;border-bottom-right-radius:4px}
 .bchat .ai{align-self:flex-start;background:rgba(255,241,223,.1);color:#fff3e4;border-bottom-left-radius:4px}
+/* program */
+.prog{display:grid;gap:12px;margin-top:22px}
+.prog .card{display:flex;gap:14px;align-items:flex-start;padding:20px 18px}
+.prog .n{color:var(--accent);font-size:15px;font-weight:800;min-width:26px;padding-top:3px}
+.prog h3{font-size:18px;line-height:1.25}
+.prog p{color:var(--muted);font-size:14.5px;margin-top:6px;line-height:1.45}
+.prog .res{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:800;color:var(--accent2)}
+.prog .card.hot .res{color:#ffd6a8}.prog .card.hot p{color:#f0d9c0}.prog .card.hot .n{color:#ffd6a8}
+.gain{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.gain div{text-align:center;border:1px solid var(--line2);border-radius:18px;padding:14px 8px;font-size:13px;font-weight:700;line-height:1.3}
+.gain b{display:block;font-size:22px;margin-bottom:6px}
 /* bonus */
 .bonus{position:relative;border-radius:28px;overflow:hidden;padding:30px 22px 24px;
   background:radial-gradient(120% 90% at 100% 0%,#9a5b2e 0%,#6b3d1f 38%,#3d2213 75%,#2a170c 100%);border:1px solid rgba(255,220,180,.16)}
@@ -299,15 +310,21 @@ footer{padding:28px 0 20px;color:var(--dim);font-size:12.5px;text-align:center;b
 <section>
   <div class="wrap">
     <div class="rv">
-      <div class="label mono">Курста</div>
-      <h2>Не <span class="acc">үйренесіз</span></h2>
+      <div class="label mono">Бағдарлама</div>
+      <h2>Курстан кейін <span class="acc">не істей аласыз</span></h2>
     </div>
-    <div class="learn">
-      <div class="card rv"><div class="ic">🎬</div><div><h3>Өз видеоңызды монтаждау</h3><p>Субтитр, зум, жазулар, обложка — бәрін ЖИ жасайды.</p></div></div>
-      <div class="card hot rv"><div class="ic">✨</div><div><h3>Түсірмей-ақ видео <span class="tagnew">ЖАҢА</span></h3><p>Мәтін жазасыз — ЖИ дауыс, анимация, графика мен мульт өзі жасалады.</p></div></div>
+    <div class="prog">
+      <div class="card rv"><span class="n mono">01</span><div><h3>Өз видеоңызды ЖИ-мен монтаждайсыз</h3><p>Субтитр, зум, жазулар, дыбыс эффектілері, обложка — бәрін ЖИ жасайды. Сіз тек түсіресіз.</p><span class="res">→ рилс 10 минутта, CapCut-сыз</span></div></div>
+      <div class="card hot rv"><span class="n mono">02</span><div><h3>Түсірмей-ақ видео жасайсыз <span class="tagnew">ЖАҢА</span></h3><p>Мәтін жазасыз — ЖИ дауыс оқиды, анимация мен графика өзі шығады. Бетіңізді көрсетпей-ақ.</p><span class="res">→ жарнамаға да, контентке де</span></div></div>
+      <div class="card rv"><span class="n mono">03</span><div><h3>2D / 3D мультфильм жасайсыз</h3><p>Кейіпкер, дауыс, субтитр — камерасыз, актерсіз. Жоғарыдағы мульттер осылай жасалды.</p><span class="res">→ көп қаралатын формат</span></div></div>
+      <div class="card rv"><span class="n mono">04</span><div><h3>Осындай сайт жасайсыз <span class="tagnew">БОНУС</span></h3><p>Курсыңызға, қызметіңізге не дүкеніңізге — баға, таймер, видео, WhatsApp батырмасымен.</p><span class="res">→ өзіңіз сата бастайсыз</span></div></div>
     </div>
-    <div class="styles rv"><span class="mono">5 стиль:</span><span>Қарапайым</span><span>Коллаж</span><span>Tech</span><span>Алтын</span><span>Мульт</span></div>
-    <a class="btn rv" style="margin-top:22px" href="#price">Үйренгім келеді →</a>
+    <div class="gain rv">
+      <div><b>⏱</b>Сағаттар үнемделеді</div>
+      <div><b>💸</b>Монтажшыға ақша төлемейсіз</div>
+      <div><b>📈</b>Күнде жаңа контент</div>
+    </div>
+    <a class="btn rv" style="margin-top:22px" href="#price">Үйренгім келеді · 4 990 ₸ →</a>
   </div>
 </section>
 
@@ -376,26 +393,6 @@ footer{padding:28px 0 20px;color:var(--dim);font-size:12.5px;text-align:center;b
       <div class="card rv"><div class="em">🚀</div><h3>Жаңадан бастаушы</h3><p>Нөлден, қадам-қадаммен</p></div>
     </div>
     <div class="card notfor rv"><b>❌ Сізге емес, егер</b> ештеңе істемей, дайын нәтиже күтсеңіз. Курс — әрекет ететіндерге.</div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section style="padding-top:0">
-  <div class="wrap about-grid">
-    <div class="about-photo rv"><div class="clip"><img src="img/about.webp" alt="Дінмохаммед Дәулетұлы" width="733" height="1300" decoding="async"></div></div>
-    <div class="rv">
-      <div class="label mono">Мен кіммін</div>
-      <h2>Сәлем, мен <span class="acc">Дінмохаммед</span></h2>
-      <p class="muted">Мобилограф, рилсмейкер. Монтажды тек телефонмен, ЖИ арқылы жасаймын — соны сізге үйретемін.</p>
-      <p class="quote">«16 жастағы мен телефонмен жасай алсам — сіз де жасай аласыз»</p>
-      <div class="facts">
-        <div class="card"><b>16</b><span>жастамын</span></div>
-        <div class="card"><b>Астана</b><span>Талдықорғаннанмын</span></div>
-        <div class="card"><b>27K+</b><span>Instagram</span></div>
-        <div class="card"><b>46K+</b><span>TikTok</span></div>
-      </div>
-      <a class="ig" href="https://instagram.com/dauletuly.dimash" target="_blank" rel="noopener">📸 @dauletuly.dimash</a>
-    </div>
   </div>
 </section>
 
