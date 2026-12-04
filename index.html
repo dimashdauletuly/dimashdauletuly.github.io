@@ -477,20 +477,16 @@ footer{padding:28px 0 20px;color:var(--dim);font-size:12.5px;text-align:center;b
   });
   document.querySelectorAll("a.wa-q").forEach(function(a){ a.href = ask; });
 
-  // Кері санақ: әр келушіге 5 минут. Басталған уақыт сақталады — бетті жаңартса да қайта басталмайды.
-  var MIN = 5, KEY = "promo_start", start = Date.now(), iv;
-  try { var st = parseInt(localStorage.getItem(KEY), 10); if (st && Date.now() - st < 24 * 3600 * 1000) start = st; else localStorage.setItem(KEY, String(start)); } catch (e) {}
-  var end = start + MIN * 60 * 1000;
-  var cds = document.querySelectorAll(".cd, .cd-bar"), timers = document.querySelectorAll(".timer");
-  function after(){
-    timers.forEach(function(el){ el.classList.add("end"); var l = el.querySelector("span"); if (l) l.textContent = "⏳ Уақыт бітті — қазір жазсаңыз, 4 990 ₸ сақталады:"; });
-    var bn = document.getElementById("basicNote"); if (bn) bn.textContent = "Уақыт бітті — WhatsApp-қа қазір жазыңыз";
-  }
+  // Кері санақ: 5 минут, біткен соң қайтадан 5 минуттан басталады (шексіз цикл).
+  var MIN = 5, KEY = "promo_start", start = Date.now(), iv, P = MIN * 60 * 1000;
+  try { var st = parseInt(localStorage.getItem(KEY), 10); if (st && st <= Date.now()) start = st; else localStorage.setItem(KEY, String(start)); } catch (e) {}
+  var cds = document.querySelectorAll(".cd, .cd-bar");
   function tick(){
-    var r = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+    var left = P - ((Date.now() - start) % P);
+    var r = Math.max(1, Math.ceil(left / 1000));
+    if (r > MIN * 60) r = MIN * 60;
     var t = [Math.floor(r / 60), r % 60].map(function(n){ return String(n).padStart(2, "0"); }).join(":");
     cds.forEach(function(el){ el.textContent = t; });
-    if (r <= 0) { clearInterval(iv); after(); }
   }
   iv = setInterval(tick, 1000); tick();
 
