@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ЖИ-монтаж туториалы — рилсті телефонмен 10 минутта · 4 990 ₸</title>
+<meta name="description" content="Рилсті телефоннан, ЖИ арқылы монтаждауды нөлден үйреніңіз. Субтитр, жазулар, обложка, түсірмей-ақ видео. Қазақ тілінде. 4 990 ₸.">
+<meta property="og:title" content="ЖИ-монтаж туториалы · 4 990 ₸">
+<meta property="og:description" content="«Монтаждап бер» деп жазасыз — ЖИ рилсті өзі жинайды. Тек телефон, қазақ тілінде, нөлден.">
+<meta property="og:image" content="https://dimashdauletuly.github.io/img/og.jpg">
+<meta name="theme-color" content="#141413">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141413; --ink2:#1d1c1a; --line:#2e2c29; --cream:#f4efe6; --cream2:#ebe4d7; --lineL:#d9d0c0;
+  --text:#ece7de; --mute:#a39d92; --muteL:#6f685c; --amber:#e9a23b; --amber2:#f6c66e; --green:#3fb68b;
+  --r:18px; --pad:22px; --max:1080px;
+  --h:"Inter Tight",system-ui,sans-serif; --b:"Inter",system-ui,sans-serif; --m:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--text);font:16px/1.55 var(--b);padding-bottom:96px;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+section{padding:72px 0}
+.light{background:var(--cream);color:var(--ink)}
+.light .mute{color:var(--muteL)}
+.mute{color:var(--mute)}
+.kick{font:700 12px/1 var(--m);letter-spacing:.14em;text-transform:uppercase;color:var(--amber);display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.kick::before{content:"";width:22px;height:1px;background:currentColor}
+.light .kick{color:#b06f12}
+h1,h2,h3{font-family:var(--h);letter-spacing:-.02em;line-height:1.05}
+h1{font-size:clamp(36px,9.6vw,76px);font-weight:800}
+h2{font-size:clamp(30px,8vw,54px);font-weight:800;margin-bottom:14px}
+h3{font-size:20px;font-weight:700;line-height:1.2}
+em{font-style:normal;color:var(--amber)}
+.light em{color:#b06f12}
+.lead{font-size:18px;max-width:560px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--amber);color:#1a1307;font:700 17px/1 var(--h);
+  padding:19px 26px;border-radius:14px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background .15s;width:100%;max-width:420px}
+.btn:hover{background:var(--amber2)} .btn:active{transform:scale(.98)}
+.btn .arr{transition:transform .2s} .btn:hover .arr{transform:translateX(4px)}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor;opacity:.85}
+.tag{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 var(--b);padding:8px 12px;border:1px solid var(--line);border-radius:99px;color:var(--mute)}
+.light .tag{border-color:var(--lineL);color:var(--muteL)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(63,182,139,.18)}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:rgba(20,20,19,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font:800 16px/1 var(--h);letter-spacing:-.01em} .logo b{color:var(--amber)}
+.top .t{font:600 12px/1 var(--m);color:var(--mute)} .top .t b{color:var(--amber2)}
+
+/* hero */
+.hero{padding:34px 0 64px}
+.hero .grid{display:grid;gap:34px}
+.hero h1{margin:18px 0 18px}
+.hero .lead{color:#cfc9bf}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}
+.chips span{font:600 14px/1 var(--b);padding:10px 13px;border-radius:10px;background:var(--ink2);border:1px solid var(--line)}
+.price-line{display:flex;align-items:baseline;gap:12px;margin-top:16px;font-family:var(--h)}
+.price-line b{font-size:30px;font-weight:800} .price-line s{color:var(--mute);font-size:18px}
+.price-line small{font:500 13px/1.3 var(--b);color:var(--mute)}
+.phone{position:relative;width:min(300px,78vw);margin:0 auto;aspect-ratio:9/16;border-radius:34px;padding:9px;background:#0b0b0a;border:1px solid var(--line);
+  box-shadow:0 40px 80px -30px rgba(233,162,59,.35)}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:26px;background:#000}
+.phone .cap{position:absolute;left:-14px;bottom:56px;background:var(--cream);color:var(--ink);font:700 13px/1.25 var(--h);padding:10px 12px;border-radius:12px;
+  max-width:190px;box-shadow:0 10px 30px rgba(0,0,0,.35);transform:rotate(-3deg)}
+.phone .cap span{display:block;font:500 11px/1.3 var(--b);color:var(--muteL);margin-top:3px}
+.sound{position:absolute;right:20px;top:20px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:16px;cursor:pointer}
+
+/* before/after strip */
+.vs{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:8px}
+.vs div{padding:18px} .vs div+div{border-left:1px solid var(--line);background:var(--ink2)}
+.vs h4{font:700 12px/1 var(--m);letter-spacing:.12em;margin-bottom:12px;color:var(--mute)} .vs div+div h4{color:var(--amber)}
+.vs li{list-style:none;font-size:15px;margin:7px 0;padding-left:22px;position:relative}
+.vs div:first-child li{color:var(--mute);text-decoration:line-through;text-decoration-color:rgba(163,157,146,.5)}
+.vs div:first-child li::before{content:"✕";position:absolute;left:0;color:#c9675a}
+.vs div+div li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+
+/* examples */
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px var(--pad) 16px;margin:26px calc(var(--pad)*-1) 0;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.ex{flex:0 0 72%;max-width:280px;scroll-snap-align:start;background:#fff;border:1px solid var(--lineL);border-radius:var(--r);overflow:hidden}
+.ex .v{position:relative;aspect-ratio:9/16;background:#111}
+.ex video{width:100%;height:100%;object-fit:cover}
+.ex .play{position:absolute;inset:0;margin:auto;width:62px;height:62px;border-radius:50%;border:0;background:rgba(244,239,230,.92);color:var(--ink);font-size:20px;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;padding-left:4px;transition:opacity .2s}
+.ex.on .play{opacity:0;pointer-events:none}
+.ex .n{position:absolute;left:12px;top:12px;font:700 11px/1 var(--m);background:rgba(20,20,19,.75);color:var(--amber2);padding:6px 8px;border-radius:6px}
+.ex .d{padding:14px 16px 16px} .ex .d p{font-size:14px;color:var(--muteL);margin-top:6px}
+.hint{font:600 12px/1 var(--m);color:var(--muteL);margin-top:4px}
+
+/* program */
+.mods{margin-top:28px;border-top:1px solid var(--line)}
+.mod{display:grid;grid-template-columns:54px 1fr;gap:6px 14px;padding:22px 0;border-bottom:1px solid var(--line)}
+.mod .no{font:700 15px/1.4 var(--m);color:var(--amber)}
+.mod p{grid-column:2;color:var(--mute);font-size:15px}
+.mod.bonus .no{color:var(--green)}
+.badge{display:inline-block;font:700 10px/1 var(--m);letter-spacing:.1em;padding:5px 7px;border-radius:5px;background:rgba(63,182,139,.15);color:var(--green);margin-left:8px;vertical-align:3px}
+
+/* steps */
+.steps{display:grid;gap:10px;margin-top:26px;counter-reset:s}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--lineL);border-radius:14px;padding:16px}
+.step b{font:700 13px/1 var(--m);background:var(--ink);color:var(--amber2);border-radius:8px;padding:8px 9px;flex:none}
+.step span{font-size:15px;color:var(--muteL)} .step strong{display:block;color:var(--ink);font-family:var(--h);font-size:17px;margin-bottom:2px}
+
+/* who */
+.who{display:grid;gap:12px;margin-top:26px}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:20px;background:var(--ink2)}
+.card .ic{font:700 12px/1 var(--m);color:var(--amber);letter-spacing:.1em;margin-bottom:12px}
+.card p{color:var(--mute);font-size:15px;margin-top:6px}
+.not{border-style:dashed;background:transparent}
+.not .ic{color:#c9675a}
+
+/* author */
+.author{display:grid;gap:24px;align-items:center}
+.author img{width:100%;max-width:360px;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);border:1px solid var(--lineL)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:20px 0}
+.stats div{border:1px solid var(--lineL);border-radius:12px;padding:12px;background:#fff}
+.stats b{display:block;font:800 24px/1 var(--h)} .stats span{font-size:12px;color:var(--muteL)}
+blockquote{font:600 19px/1.4 var(--h);border-left:3px solid #b06f12;padding-left:14px;margin-top:8px}
+
+/* objections */
+.obj{display:grid;gap:12px;margin-top:26px}
+.obj .card h3{font-size:18px}
+
+/* offer */
+.offer{border:1px solid var(--amber);border-radius:24px;padding:26px 22px;background:linear-gradient(180deg,rgba(233,162,59,.08),transparent 60%);margin-top:26px;max-width:560px}
+.offer .pr{display:flex;align-items:baseline;gap:14px;font-family:var(--h);margin:12px 0 4px}
+.offer .pr b{font-size:56px;font-weight:800;letter-spacing:-.03em} .offer .pr s{font-size:22px;color:var(--mute)}
+.offer .off{display:inline-block;font:700 12px/1 var(--m);background:var(--amber);color:#1a1307;padding:6px 8px;border-radius:6px}
+.offer ul{list-style:none;margin:20px 0 22px}
+.offer li{padding:10px 0 10px 28px;border-top:1px solid var(--line);position:relative;font-size:15px}
+.offer li::before{content:"✓";position:absolute;left:2px;color:var(--green);font-weight:700}
+.timer{display:flex;gap:6px;align-items:center;font:700 14px/1 var(--m);margin:6px 0 18px;color:var(--mute)}
+.timer span{background:var(--ink2);border:1px solid var(--line);color:var(--text);padding:8px 9px;border-radius:8px;min-width:44px;text-align:center;white-space:nowrap}
+.flow{display:grid;gap:6px;margin-top:18px;font-size:14px;color:var(--mute)}
+.flow b{font-family:var(--m);color:var(--amber);margin-right:8px}
+.more{font-size:14px;color:var(--mute);margin-top:18px} .more a{color:var(--amber2)}
+
+/* faq */
+.faq{margin-top:24px;border-top:1px solid var(--lineL)}
+.q{border-bottom:1px solid var(--lineL)}
+.q button{width:100%;text-align:left;background:none;border:0;color:var(--ink);font:700 17px/1.35 var(--h);padding:20px 40px 20px 0;position:relative;cursor:pointer}
+.q button::after{content:"+";position:absolute;right:4px;top:16px;font:500 26px/1 var(--b);color:#b06f12;transition:transform .25s}
+.q.open button::after{transform:rotate(45deg)}
+.q .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s}
+.q.open .a{grid-template-rows:1fr}
+.q .a>div{overflow:hidden;color:var(--muteL);font-size:15px}
+.q .a p{padding:0 0 20px}
+
+/* final + footer */
+.final{text-align:left}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+footer a{color:var(--text)}
+
+/* sticky bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));transform:translateY(120%);transition:transform .35s}
+.bar.show{transform:none}
+.bar .in{max-width:560px;margin:0 auto;display:flex;align-items:center;gap:12px;background:rgba(29,28,26,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border:1px solid var(--line);border-radius:18px;padding:10px 10px 10px 16px;box-shadow:0 16px 40px rgba(0,0,0,.45)}
+.bar .p{flex:1;line-height:1.15} .bar .p b{font:800 20px/1 var(--h)} .bar .p s{color:var(--mute);font-size:13px;margin-left:6px}
+.bar .p small{display:block;font:500 12px/1.3 var(--b);color:var(--mute);margin-top:3px}
+.bar .btn{width:auto;padding:15px 18px;font-size:15px}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (min-width:860px){
+  :root{--pad:40px}
+  section{padding:110px 0}
+  .hero .grid{grid-template-columns:1.15fr .85fr;align-items:center}
+  .ex{flex-basis:260px}
+  .who{grid-template-columns:repeat(2,1fr)}
+  .obj{grid-template-columns:repeat(3,1fr)}
+  .author{grid-template-columns:.8fr 1.2fr}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .step{flex-direction:column}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <div class="logo">ЖИ<b>·</b>монтаж</div>
+  <div class="t">4 990 ₸ · <b id="tTop">31.12 дейін</b></div>
+</div></header>
+
+<!-- 1. HERO -->
+<section class="hero"><div class="wrap grid">
+  <div>
+    <span class="tag"><i class="dot"></i>ЖИ-монтаж туториалы · қазақ тілінде</span>
+    <h1>Рилсті <em>телефонмен</em>, 10 минутта монтаждаңыз</h1>
+    <p class="lead">Видеоңызды жібересіз, «монтаждап бер» деп жазасыз. Субтитр, жазулар, зум, обложканы ЖИ өзі жасайды. Сіз тек тексеріп, түзетесіз.</p>
+    <div class="chips"><span>📱 Тек телефон</span><span>💻 Компьютер керек емес</span><span>🧩 Нөлден</span></div>
+    <a class="btn buy" href="#offer">Курсты алу · 4 990 ₸ <span class="arr">→</span></a>
+    <div class="price-line"><b>4 990 ₸</b><s>9 990 ₸</s><small>Бір рет төлейсіз,<br>сабақтар мәңгі сізде</small></div>
+  </div>
+  <div class="phone rv">
+    <video id="heroVid" src="video/ad.mp4" poster="video/ad.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    <button class="sound" id="snd" aria-label="Дыбысты қосу">🔇</button>
+    <div class="cap">Бұл жарнаманы да ЖИ жасады<span>дауыс, анимация, субтитр, музыка</span></div>
+  </div>
+</div></section>
+
+<!-- before / after -->
+<section style="padding-top:0"><div class="wrap">
+  <div class="vs rv">
+    <div><h4>БҰРЫН</h4><ul><li>Сағаттап CapCut</li><li>Әр субтитр қолмен</li><li>Компьютер керек</li></ul></div>
+    <div><h4>ЕНДІ</h4><ul><li>«Монтаждап бер» деп жазасыз</li><li>Субтитр өзі шығады</li><li>Бәрі телефонда</li></ul></div>
+  </div>
+</div></section>
+
+<!-- 2. EXAMPLES -->
+<section class="light"><div class="wrap">
+  <div class="kick">Нәтижелер мен мысалдар</div>
+  <h2>Мұның бәрін <em>ЖИ</em> монтаждады</h2>
+  <p class="lead mute">Мен бұл видеоларды CapCut ашпай, телефоннан жасадым. Курста дәл осы тәсілді үйретемін.</p>
+  <div class="rail">
+    <figure class="ex"><div class="v"><span class="n">01</span><video src="video/reel1.mp4" poster="video/reel1.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру">▶</button></div>
+      <div class="d"><h3>Сөйлеп тұрған видео</h3><p>Субтитр, зум, жазулар. CapCut-қа қол тигізбей монтаждалды.</p></div></figure>
+    <figure class="ex"><div class="v"><span class="n">02</span><video src="video/reel2.mp4" poster="video/reel2.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру">▶</button></div>
+      <div class="d"><h3>Жарық + анимация</h3><p>Мульт-кейіпкер мен инфографика видеоны «тірілтеді».</p></div></figure>
+    <figure class="ex"><div class="v"><span class="n">03</span><video src="video/reel3.mp4" poster="video/reel3.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру">▶</button></div>
+      <div class="d"><h3>B-roll + графика</h3><p>Анимация мен интерфейс кірістірілген, қарауға қызық рилс.</p></div></figure>
+    <figure class="ex"><div class="v"><span class="n">04</span><video src="video/ad.mp4" poster="video/ad.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру">▶</button></div>
+      <div class="d"><h3>Түсірмей-ақ видео</h3><p>Тек мәтін жаздым. Дауыс, графика, музыка — ЖИ. Камера мүлде керек болмады.</p></div></figure>
+  </div>
+  <p class="hint">← сырғытыңыз →</p>
+</div></section>
+
+<!-- 3. PROGRAM -->
+<section><div class="wrap two">
+  <div>
+    <div class="kick">Курста не бар</div>
+    <h2>Баптаудан <em>дайын рилске</em> дейін</h2>
+    <p class="lead mute">Әр сабақ телефон экранынан, қадам-қадаммен көрсетілген. Қайталап отырсаңыз болды.</p>
+  </div>
+  <div class="mods">
+    <div class="mod rv"><span class="no">01</span><h3>Телефонды дайындау</h3><p>Керекті қосымшаларды орнатып, бір рет баптайсыз. Бұдан кейін бәрі дайын тұрады.</p></div>
+    <div class="mod rv"><span class="no">02</span><h3>Видеоны жіберу және «монтаждап бер»</h3><p>Түсірген видеоны қалай жүктеу керек, ЖИ-ге не деп жазу керек — дайын үлгімен.</p></div>
+    <div class="mod rv"><span class="no">03</span><h3>Эскиз және түзету</h3><p>Рендерден бұрын эскизді көресіз. Ұнамаған жерін қарапайым сөзбен айтып, түзетесіз.</p></div>
+    <div class="mod rv"><span class="no">04</span><h3>Субтитр, жазу, зум, обложка</h3><p>Бетке тимейтін жазулар, маңызды сөзді бөлу, дыбыс эффектілері, тартымды обложка.</p></div>
+    <div class="mod rv"><span class="no">05</span><h3>Түсірмей-ақ видео</h3><p>Тек мәтін жазасыз — ЖИ дауыс, анимация, графика мен мульт өзі жасалады. 5 стиль: қарапайым, коллаж, tech, алтын, мульт.</p></div>
+    <div class="mod rv"><span class="no">06</span><h3>Дайын рилсті телефонға сақтау</h3><p>Видеоны галереяға түсіріп, Instagram мен TikTok-қа бірден саласыз.</p></div>
+    <div class="mod bonus rv"><span class="no">+</span><h3>Үйде кинодағыдай түсіру<span class="badge">БОНУС</span></h3><p>Кәсіби жабдықсыз: терезе жарығы, киношный көлеңке, камера баптауы.</p></div>
+  </div>
+</div></section>
+
+<!-- how it works -->
+<section class="light"><div class="wrap">
+  <div class="kick">Іс жүзінде қалай</div>
+  <h2>Бір рилс — <em>4 қадам</em></h2>
+  <div class="steps">
+    <div class="step rv"><b>01</b><span><strong>Түсіресіз</strong>немесе тек мәтін жазасыз</span></div>
+    <div class="step rv"><b>02</b><span><strong>ЖИ-ге жібересіз</strong>«Монтаждап бер» — болды</span></div>
+    <div class="step rv"><b>03</b><span><strong>Эскизді көресіз</strong>рендерге дейін түзетесіз</span></div>
+    <div class="step rv"><b>04</b><span><strong>Дайын рилс</strong>галереяңызда тұр</span></div>
+  </div>
+</div></section>
+
+<!-- 4. WHO -->
+<section><div class="wrap">
+  <div class="kick">Кімге арналған</div>
+  <h2>Өзіңізді <em>табыңыз</em></h2>
+  <div class="who">
+    <div class="card rv"><div class="ic">БЛОГЕР · АВТОР</div><h3>Күнде контент шығарғыңыз келеді</h3><p>Монтажға кететін сағаттарды үнемдеп, сол уақытта жаңа видео түсіресіз.</p></div>
+    <div class="card rv"><div class="ic">САРАПШЫ · КӘСІПКЕР</div><h3>Өз бизнесіңізге рилс керек</h3><p>Монтажерге ақша төлемей-ақ, тауарыңыз бен қызметіңіз туралы видеоны өзіңіз жасайсыз.</p></div>
+    <div class="card rv"><div class="ic">SMM · ТАРГЕТОЛОГ · МОБИЛОГРАФ</div><h3>Тапсырыс көп, уақыт аз</h3><p>Клиентке видеоны тезірек тапсырасыз — сол уақытқа көбірек тапсырыс аласыз.</p></div>
+    <div class="card rv"><div class="ic">ЖАҢАДАН БАСТАУШЫ</div><h3>Монтажды мүлде білмейсіз</h3><p>Ештеңе білу керек емес. Бәрі нөлден, телефон экранынан көрсетіледі.</p></div>
+    <div class="card not rv"><div class="ic">✕ СІЗГЕ ЕМЕС, ЕГЕР</div><h3>Ештеңе істемей, дайын нәтиже күтсеңіз</h3><p>ЖИ монтажды жасайды, бірақ видеоны түсіру не мәтінді жазу — сізден. Курс әрекет ететіндерге.</p></div>
+  </div>
+</div></section>
+
+<!-- AUTHOR -->
+<section class="light"><div class="wrap author">
+  <img src="img/about.webp" alt="Курс авторы Дінмохаммед" loading="lazy">
+  <div>
+    <div class="kick">Курс авторы</div>
+    <h2>Сәлем, мен <em>Дінмохаммед</em></h2>
+    <p class="lead mute">Мобилограф, рилсмейкер. Монтажды тек телефонмен, ЖИ арқылы жасаймын. Өзім күнде қолданатын тәсілді сізге үйретемін.</p>
+    <div class="stats">
+      <div><b>27K+</b><span>Instagram</span></div>
+      <div><b>46K+</b><span>TikTok</span></div>
+      <div><b>16</b><span>жастамын</span></div>
+    </div>
+    <blockquote>«16 жастағы мен телефонмен жасай алсам — сіз де жасай аласыз»</blockquote>
+    <p class="mute" style="margin-top:14px;font-size:14px">📸 <a href="https://instagram.com/dauletuly.dimash" target="_blank" rel="noopener">@dauletuly.dimash</a></p>
+  </div>
+</div></section>
+
+<!-- 5. OBJECTIONS -->
+<section><div class="wrap">
+  <div class="kick">Күмән болса</div>
+  <h2>Ойыңыздағы <em>3 сұрақ</em></h2>
+  <div class="obj">
+    <div class="card rv"><div class="ic">«ҚИЫН ЕМЕС ПЕ?»</div><h3>Жазу білсеңіз — жетеді</h3><p>ЖИ-мен қарапайым сөзбен сөйлесесіз. Арнайы бағдарлама, «таймлайн», кейфрейм үйренудің қажеті жоқ.</p></div>
+    <div class="card rv"><div class="ic">«КОМПЬЮТЕР КЕРЕК ПЕ?»</div><h3>Жоқ, тек телефон</h3><p>iPhone не Android жеткілікті. Курстағы бүкіл монтаж телефоннан жасалады.</p></div>
+    <div class="card rv"><div class="ic">«ТӨЛЕГЕН СОҢ НЕ БОЛАДЫ?»</div><h3>Сілтемені бірден аласыз</h3><p>Kaspi чегін WhatsApp-қа жібересіз — курсқа кіру сілтемесі сол жерге келеді.</p></div>
+  </div>
+</div></section>
+
+<!-- 6. OFFER -->
+<section class="light" id="offer"><div class="wrap two">
+  <div>
+    <div class="kick">Қатысу</div>
+    <h2>Бір рет төлейсіз — <em>тәсіл мәңгі сізде</em></h2>
+    <p class="lead mute">Тәсілді бір рет үйренесіз де, кейінгі әр рилсті монтажерсіз, өзіңіз жасайсыз.</p>
+  </div>
+  <div class="offer" style="background:var(--ink);color:var(--text)">
+    <span class="off" id="offTag">−50% · 31 желтоқсанға дейін</span>
+    <div class="pr"><b>4 990 ₸</b><s id="oldP">9 990 ₸</s></div>
+    <div class="timer" id="timer">Жеңілдік бітуіне: <span id="d">--</span><span id="h">--</span>:<span id="m">--</span>:<span id="s">--</span></div>
+    <ul>
+      <li>Телефонмен ЖИ-монтаж: видеоны жіберуден дайын рилске дейін</li>
+      <li>Түсірмей-ақ видео: дауыс, анимация, мульт — 5 стиль</li>
+      <li>Дайын үлгілер: ЖИ-ге не деп жазу керек</li>
+      <li>Бонус: үйде кинодағыдай түсіру</li>
+      <li>Мәңгі қолжетімділік, қазақ тілінде</li>
+    </ul>
+    <a class="btn buy" href="#" target="_blank" rel="noopener">Курсты алу · 4 990 ₸ <span class="arr">→</span></a>
+    <div class="flow">
+      <div><b>01</b>Батырманы басып, WhatsApp-қа жазасыз</div>
+      <div><b>02</b>Kaspi-ге аударып, чек жібересіз</div>
+      <div><b>03</b>Курсқа сілтеме аласыз</div>
+    </div>
+    <p class="more">Жеке талдау не Zoom-сабақ керек пе? Тарифтер — <a href="index.html#price">негізгі бетте</a>.</p>
+  </div>
+</div></section>
+
+<!-- 7. FAQ -->
+<section class="light" style="padding-top:0"><div class="wrap">
+  <div class="kick">Жиі сұрайтындар</div>
+  <h2>Төлемес <em>бұрын</em></h2>
+  <div class="faq">
+    <div class="q"><button aria-expanded="false">Монтажды мүлде білмеймін — түсінемін бе?</button><div class="a"><div><p>Иә. Бәрі нөлден, телефон экранынан қадам-қадаммен көрсетіледі. Сабақты қайталап көріп, бірге жасай бересіз.</p></div></div></div>
+    <div class="q"><button aria-expanded="false">Қандай телефон керек?</button><div class="a"><div><p>Кез келген заманауи iPhone не Android. Компьютер керек емес.</p></div></div></div>
+    <div class="q"><button aria-expanded="false">CapCut не басқа бағдарлама керек пе?</button><div class="a"><div><p>Жоқ. Монтажды ЖИ жасайды — сіз тек не керек екенін жазасыз.</p></div></div></div>
+    <div class="q"><button aria-expanded="false">Уақытым аз — үлгеремін бе?</button><div class="a"><div><p>Иә. Сабақтарды өзіңізге ыңғайлы уақытта көресіз, кесте жоқ.</p></div></div></div>
+    <div class="q"><button aria-expanded="false">Қолжетімділік қанша уақытқа?</button><div class="a"><div><p>Мәңгі. Бір рет төлейсіз — сабақтарды кез келген уақытта қайта көресіз.</p></div></div></div>
+    <div class="q"><button aria-expanded="false">Қалай төлеймін?</button><div class="a"><div><p>Kaspi арқылы. «Курсты алу» батырмасын басыңыз — WhatsApp ашылады, сол жерде реквизит пен келесі қадамды жазамын.</p></div></div></div>
+    <div class="q"><button aria-expanded="false">Төлегеннен кейін не болады?</button><div class="a"><div><p>Чекті жібересіз — курсқа кіру сілтемесін WhatsApp-қа аласыз.</p></div></div></div>
+    <div class="q"><button aria-expanded="false">Қай тілде?</button><div class="a"><div><p>Қазақ тілінде.</p></div></div></div>
+  </div>
+</div></section>
+
+<!-- final CTA -->
+<section class="final"><div class="wrap">
+  <h2>Келесі рилсіңізді <em>сағатпен емес,</em> минутпен монтаждаңыз</h2>
+  <p class="lead mute" style="margin-bottom:24px">4 990 ₸ — бір рет. Тәсіл өмір бойы сізде.</p>
+  <a class="btn buy" href="#" target="_blank" rel="noopener">Курсты алу · 4 990 ₸ <span class="arr">→</span></a>
+  <p class="mute" style="margin-top:16px;font-size:14px">Сұрақ бар ма? <a class="ask" href="#" target="_blank" rel="noopener">WhatsApp-қа жазыңыз</a></p>
+</div></section>
+
+<footer><div class="wrap">© 2026 Дінмохаммед Дәулетұлы · <a href="https://instagram.com/dauletuly.dimash" target="_blank" rel="noopener">@dauletuly.dimash</a></div></footer>
+
+<!-- 8. STICKY CTA -->
+<div class="bar" id="bar"><div class="in">
+  <div class="p"><b>4 990 ₸</b><s id="barOld">9 990 ₸</s><small id="barT">Мәңгі қолжетімділік</small></div>
+  <a class="btn buy" href="#" target="_blank" rel="noopener">Курсты алу →</a>
+</div></div>
+
+<script>
+(function(){
+  // === БАПТАУ: осы үш жолды ғана өзгертесіз ===
+  var PHONE = "77755002010";                              // WhatsApp нөмірі
+  var DEADLINE = Date.parse("2026-12-31T23:59:59+05:00"); // жеңілдік соңы (Астана уақыты)
+  var MSG = "Сәлеметсіз бе! ЖИ-монтаж туториалын 4 990 ₸-ге алғым келеді 🙌";
+
+  var buy = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(MSG);
+  var ask = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent("Сәлеметсіз бе! Курс туралы сұрағым бар.");
+  document.querySelectorAll("a.buy").forEach(function(a){ if (a.getAttribute("href") === "#") a.href = buy; });
+  document.querySelectorAll("a.ask").forEach(function(a){ a.href = ask; });
+
+  // таймер: мерзім өтсе — «−50%» белгісі мен ескі баға жасырылады, баға 4 990 ₸ болып қала береді
+  var el = {d:document.getElementById("d"),h:document.getElementById("h"),m:document.getElementById("m"),s:document.getElementById("s")};
+  function pad(n){ return (n < 10 ? "0" : "") + n; }
+  function tick(){
+    var left = Math.max(0, DEADLINE - Date.now());
+    if (!left) {
+      ["timer","offTag","oldP","barOld"].forEach(function(id){ var x = document.getElementById(id); if (x) x.style.display = "none"; });
+      document.getElementById("tTop").textContent = "мәңгі қолжетімділік";
+      document.querySelector(".price-line s").style.display = "none";
+      return;
+    }
+    var s = Math.floor(left / 1000);
+    el.d.textContent = Math.floor(s / 86400) + " күн"; el.h.textContent = pad(Math.floor(s / 3600) % 24);
+    el.m.textContent = pad(Math.floor(s / 60) % 60); el.s.textContent = pad(s % 60);
+    document.getElementById("barT").textContent = "−50% · " + Math.floor(s / 86400) + " күн қалды";
+    setTimeout(tick, 1000);
+  }
+  tick();
+
+  // FAQ аккордеон
+  document.querySelectorAll(".q button").forEach(function(b){
+    b.addEventListener("click", function(){
+      var q = b.parentNode, open = !q.classList.contains("open");
+      document.querySelectorAll(".q.open").forEach(function(o){ o.classList.remove("open"); o.querySelector("button").setAttribute("aria-expanded","false"); });
+      if (open) { q.classList.add("open"); b.setAttribute("aria-expanded","true"); }
+    });
+  });
+
+  // мысал видеолар: басқанда ойнайды, басқасы тоқтайды
+  document.querySelectorAll(".ex").forEach(function(ex){
+    var v = ex.querySelector("video");
+    ex.querySelector(".play").addEventListener("click", function(){
+      document.querySelectorAll(".ex video").forEach(function(o){ if (o !== v) { o.pause(); o.closest(".ex").classList.remove("on"); } });
+      v.muted = false; v.play(); ex.classList.add("on");
+    });
+    v.addEventListener("click", function(){ if (!v.paused) { v.pause(); ex.classList.remove("on"); } });
+    v.addEventListener("ended", function(){ ex.classList.remove("on"); });
+  });
+
+  // hero видеосының дыбысы
+  var hv = document.getElementById("heroVid"), snd = document.getElementById("snd");
+  snd.addEventListener("click", function(){ hv.muted = !hv.muted; if (!hv.muted) { hv.currentTime = 0; hv.play(); } snd.textContent = hv.muted ? "🔇" : "🔊"; });
+
+  // төменгі панель: hero-дан өткенде шығады, баға блогында жасырылады
+  var bar = document.getElementById("bar"), hero = document.querySelector(".hero"), offer = document.getElementById("offer");
+  function onScroll(){
+    var y = window.scrollY, past = y > hero.offsetHeight - 120;
+    var r = offer.getBoundingClientRect(), inOffer = r.top < window.innerHeight * 0.6 && r.bottom > 120;
+    bar.classList.toggle("show", past && !inOffer);
+  }
+  window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+  // блоктар жұмсақ шығады
+  var io = "IntersectionObserver" in window ? new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, {rootMargin:"0px 0px -8% 0px"}) : null;
+  document.querySelectorAll(".rv").forEach(function(x){ io ? io.observe(x) : x.classList.add("in"); });
+})();
+</script>
+</body>
+</html>
