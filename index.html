@@ -83,7 +83,8 @@ section{padding:64px 0;overflow-x:clip}
 @keyframes pulse{50%{opacity:.45}}
 
 /* works */
-.reels-head{display:flex;justify-content:space-between;align-items:end}
+.reels-head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:4px 12px}
+.reels-sub{color:var(--muted);font-size:14.5px;margin-top:-6px}
 .reels-head small{color:var(--dim);font-size:12px;font-weight:700;white-space:nowrap;margin-bottom:14px}
 .reels{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 18px;margin:16px -18px 0;padding:4px 18px 14px;scrollbar-width:none}
 .reels::-webkit-scrollbar{display:none}
@@ -231,6 +232,7 @@ footer{padding:28px 0 20px;color:var(--dim);font-size:12.5px;text-align:center;b
   .who{grid-template-columns:repeat(4,1fr)}
   .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
   .plans{grid-template-columns:repeat(3,1fr);align-items:stretch}
+  .plans.one{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}
   .flow2{grid-template-columns:repeat(3,1fr)}
   .bonus{padding:52px 48px}
 }
@@ -269,13 +271,24 @@ footer{padding:28px 0 20px;color:var(--dim);font-size:12.5px;text-align:center;b
 <section style="padding-top:44px">
   <div class="wrap">
     <div class="reels-head rv">
-      <div><div class="label mono">Нәтиже</div><h2>Менің <span class="acc">жұмыстарым</span></h2></div>
+      <div><div class="label mono">01 · Өз видеоңыз</div><h2>Мені <span class="acc">Claude монтаждады</span></h2></div>
       <small>сырғытыңыз →</small>
     </div>
+    <p class="reels-sub rv">Түсіремін → ЖИ-ге жіберемін → дайын рилс. CapCut-сыз.</p>
     <div class="reels rv">
-      <figure class="reel"><div class="scr"><video src="video/reel1.mp4" poster="video/reel1.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру"><span>▶</span></button></div><figcaption>Бұл видеоны ЖИ монтаждады<span>CapCut-қа қол тигізбей</span></figcaption></figure>
-      <figure class="reel"><div class="scr"><video src="video/reel2.mp4" poster="video/reel2.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру"><span>▶</span></button></div><figcaption>Мульт-кейіпкер + анимация<span>мульт-кейіпкер, инфографика</span></figcaption></figure>
+      <figure class="reel"><div class="scr"><video src="video/reel6.mp4" poster="video/reel6.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру"><span>▶</span></button></div><figcaption>Бұл видеоны Claude монтаждады<span>субтитр, анимация, эффект</span></figcaption></figure>
+      <figure class="reel"><div class="scr"><video src="video/reel1.mp4" poster="video/reel1.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру"><span>▶</span></button></div><figcaption>Сөйлейтін видео<span>субтитр, зум, жазулар</span></figcaption></figure>
+      <figure class="reel"><div class="scr"><video src="video/reel2.mp4" poster="video/reel2.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру"><span>▶</span></button></div><figcaption>Кітап туралы рилс<span>жазулар, B-roll, анимация</span></figcaption></figure>
       <figure class="reel"><div class="scr"><video src="video/reel3.mp4" poster="video/reel3.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру"><span>▶</span></button></div><figcaption>B-roll + графика<span>анимация мен интерфейс</span></figcaption></figure>
+    </div>
+
+    <div class="reels-head rv" style="margin-top:40px">
+      <div><div class="label mono">02 · Түсірмей-ақ</div><h2>2D / 3D <span class="acc">мультфильмдер</span></h2></div>
+      <small>сырғытыңыз →</small>
+    </div>
+    <p class="reels-sub rv">Камера да, актер де жоқ — кейіпкер, дауыс, субтитр бәрі ЖИ.</p>
+    <div class="reels rv">
+      <figure class="reel"><div class="scr"><video src="video/reel7.mp4" poster="video/reel7.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру"><span>▶</span></button></div><figcaption>Мульт-тарих<span>өнеркәсіп төңкерісі, 1 мин</span></figcaption></figure>
       <figure class="reel"><div class="scr"><video src="video/reel4.mp4" poster="video/reel4.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру"><span>▶</span></button></div><figcaption>2D мультфильм<span>кейіпкер, дауыс, субтитр — ЖИ</span></figcaption></figure>
       <figure class="reel"><div class="scr"><video src="video/reel5.mp4" poster="video/reel5.jpg" playsinline preload="none"></video><button class="play" aria-label="Көру"><span>▶</span></button></div><figcaption>3D мультфильм<span>тарихи сюжет, камерасыз</span></figcaption></figure>
     </div>
@@ -391,12 +404,13 @@ footer{padding:28px 0 20px;color:var(--dim);font-size:12.5px;text-align:center;b
   <div class="wrap">
     <div class="rv">
       <div class="label mono">Қатысу</div>
-      <h2>Тарифті <span class="acc">таңдаңыз</span></h2>
+      <h2>Курсқа <span class="acc">қосылу</span></h2>
     </div>
     <div class="timer rv" style="margin-top:16px"><span>⏳ Жеңілдік бітуіне:</span><span class="cd">05:00</span></div>
-    <div class="plans">
-      <div class="plan rv">
-        <div class="pname mono">Базалық</div>
+    <div class="plans one">
+      <div class="plan hot rv">
+        <div class="ribbon">🔥 Жеңілдікпен</div>
+        <div class="pname mono">ЖИ-монтаж курсы</div>
         <div class="pp" id="basicPrice"><b>4 990 ₸</b><s>14 990 ₸</s><span class="badge">−67%</span></div>
         <p class="pnote" id="basicNote">Жеңілдік бағасы сізге 5 минутқа сақталады</p>
         <ul>
@@ -404,35 +418,13 @@ footer{padding:28px 0 20px;color:var(--dim);font-size:12.5px;text-align:center;b
           <li>Түсірмей-ақ видео: дауыс, анимация, мульт</li>
           <li>Бонус: осындай сайт жасау (ЖИ-мен)</li>
           <li>Дайын шаблон мен скиллдер</li>
+          <li>2D / 3D мультфильм жасау</li>
           <li>Мәңгі қолжетімділік</li>
         </ul>
-        <a class="btn wa" data-plan="Базалық" href="#" target="_blank" rel="noopener">Базалықты алу →</a>
-      </div>
-      <div class="plan hot rv">
-        <div class="ribbon">🔥 Ең тиімді</div>
-        <div class="pname mono">Талдау</div>
-        <div class="pp"><b>14 990 ₸</b></div>
-        <p class="pnote">Курс + менің жеке кері байланысым</p>
-        <ul>
-          <li><b>Базалықтың бәрі</b></li>
-          <li>3 видеоңызды жеке талдаймын</li>
-          <li>Әр видеоға нақты кеңес: монтаж, жарық, хук</li>
-        </ul>
-        <a class="btn dark wa" data-plan="Талдау" href="#" target="_blank" rel="noopener">Талдауды алу →</a>
-      </div>
-      <div class="plan rv">
-        <div class="pname mono">VIP</div>
-        <div class="pp"><b>25 000 ₸</b></div>
-        <p class="pnote">Жеке сабақ — бірге баптаймыз</p>
-        <ul>
-          <li><b>Талдаудың бәрі</b></li>
-          <li>1 сағат жеке Zoom-сабақ</li>
-          <li>Бәрін бірге баптап, сұрақтарыңызға жауап беремін</li>
-        </ul>
-        <a class="btn wa" data-plan="VIP" href="#" target="_blank" rel="noopener">VIP алу →</a>
+        <a class="btn dark wa" href="#" target="_blank" rel="noopener">Курсты алу · 4 990 ₸ →</a>
       </div>
     </div>
-    <div class="flow2 rv"><div><b class="mono">01</b>Тарифті таңдап, WhatsApp-қа жазасыз</div><div><b class="mono">02</b>Kaspi-ге аударып, чек жібересіз</div><div><b class="mono">03</b>Курсқа сілтеме аласыз</div></div>
+    <div class="flow2 rv"><div><b class="mono">01</b>Батырманы басып, WhatsApp-қа жазасыз</div><div><b class="mono">02</b>Kaspi-ге аударып, чек жібересіз</div><div><b class="mono">03</b>Курсқа сілтеме аласыз</div></div>
   </div>
 </section>
 
